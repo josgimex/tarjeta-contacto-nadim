@@ -1,0 +1,14 @@
+{
+  "name": "gimex-tarjeta-digital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tarjeta de presentación digital de Nadim Reséndiz — Consultoría Gimex",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --minify",
+    "watch": "tailwindcss -c tailwind.config.js -i src/input.css -o styles.css --watch",
+    "test": "node tests/qr.test.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
